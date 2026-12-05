@@ -2,7 +2,7 @@
   "saison": "2026/27",
   "liga": "DEB-Oberliga Süd",
   "modus": "Doppelrunde, 52 Spieltage, Hauptrunde bis 21.02.2027",
-  "standGeneriert": "2026-12-04",
+  "standGeneriert": "2026-12-05",
   "quelle": "hockeyweb.de",
   "teams": [
     {
@@ -2048,7 +2048,7 @@
     {
       "id": "17667",
       "datum": "2027-01-06",
-      "zeit": "17:30",
+      "zeit": "15:00",
       "heim": "selb",
       "gast": "deggendorf",
       "spieltag": 35
