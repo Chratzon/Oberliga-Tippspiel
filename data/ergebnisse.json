@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "aktualisiert": "2026-12-12T18:11:13.974Z",
+  "aktualisiert": "2026-12-13T17:41:17.877Z",
   "quelle": "hockeyweb.de",
   "ergebnisse": {
     "17413": {
@@ -902,6 +902,11 @@
       "h": 2,
       "a": 3,
       "art": "OT"
+    },
+    "17595": {
+      "h": 1,
+      "a": 2,
+      "art": "REG"
     },
     "17601": {
       "h": 4,
