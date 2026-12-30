@@ -2,7 +2,7 @@
   "saison": "2026/27",
   "liga": "DEB-Oberliga Süd",
   "modus": "Doppelrunde, 52 Spieltage, Hauptrunde bis 21.02.2027",
-  "standGeneriert": "2026-12-29",
+  "standGeneriert": "2026-12-30",
   "quelle": "hockeyweb.de",
   "teams": [
     {
@@ -2550,6 +2550,14 @@
       "spieltag": 44
     },
     {
+      "id": "17721",
+      "datum": "2027-01-31",
+      "zeit": "16:00",
+      "heim": "deggendorf",
+      "gast": "peiting",
+      "spieltag": 44
+    },
+    {
       "id": "17719",
       "datum": "2027-01-31",
       "zeit": "17:30",
@@ -2587,14 +2595,6 @@
       "zeit": "18:00",
       "heim": "hoechstadt",
       "gast": "tigers",
-      "spieltag": 44
-    },
-    {
-      "id": "17721",
-      "datum": "2027-01-31",
-      "zeit": "18:45",
-      "heim": "deggendorf",
-      "gast": "peiting",
       "spieltag": 44
     },
     {
